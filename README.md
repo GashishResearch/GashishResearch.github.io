@@ -11,4 +11,4 @@ Standalone, responsive academic profile page. Open `index.html` directly in a br
 - `assets/press/`: PLOS article figures for the 2023 coverage, plus two original schematic summaries of the 2018 paper (not data plots)
 - `SOURCES.md`: content and image provenance, credits, and the one publication-detail placeholder
 
-The fourth publication card is marked with missing venue/year details because the source profile did not list them. Confirm those details before publishing the site publicly.
+The fourth publication card lists no venue or year because the source profile did not list them.
